@@ -31,11 +31,14 @@ Ya subidas:
     benjamin-gaete.png     (Directiva)
     gustavo-gonzalez.jpg   (Directiva)
     ignacio-diaz.png       (Directiva)
+    isabella-perez.jpg     (Directiva)
+    cesar-gac.jpg          (Comisión Revisora de Cuentas y Líderes)
+    tomas-riarte.png       (Comisión Revisora de Cuentas)
     ayelen-aguilera.jpg    (Líderes de comisión)
-    cesar-gac.jpg          (Líderes de comisión)
     clemente-velasco.png   (Líderes de comisión)
 
 Faltan (la página ya las está esperando con estos nombres):
-    isabella-perez.jpg     (Directiva)
+    catalina-tamayo.jpg    (Comisión Revisora de Cuentas)
     carlos-cruz.jpg        (Líderes de comisión)
     juan-toledo.jpg        (Líderes de comisión)
+    y las 3 de la Comisión de Ética, cuando se definan sus integrantes
